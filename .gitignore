@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+*.egg
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Project-specific large/generated files
+*.mp4
+*.avi
+*.mov
+*.pt
+*.onnx
+*.engine
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
